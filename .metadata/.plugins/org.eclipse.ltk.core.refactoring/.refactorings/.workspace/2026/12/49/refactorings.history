@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;JSPProject&apos; to &apos;JSPCRUDProject&apos;" description="Rename resource &apos;JSPProject&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/JSPProject" name="JSPCRUDProject" stamp="1796200962114" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;JSPCRUDProject&apos; to &apos;JSPProject&apos;" description="Rename resource &apos;JSPCRUDProject&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/JSPCRUDProject" name="JSPProject" stamp="1796201378119" updateReferences="true"/>
+</session>

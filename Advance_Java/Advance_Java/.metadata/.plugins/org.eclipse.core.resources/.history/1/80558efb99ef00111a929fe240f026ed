@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="registration servlet" method="post">
+      <table>
+      <tr>
+      <td>Employee Name : </td>
+      <td><input type="text" name="empName"></td>
+      </tr>
+      
+      <tr>
+      <td>Employee Password :</td>
+      <td><input type="password" name="empPass"></td>
+      </tr>
+      
+      <tr>
+      <td>Employee Email :</td>
+      <td><input type="email" name="empEmail"></td>
+      </tr>
+      
+      <tr>
+      <td>Employee Gender :</td>
+      <td>
+      <input type="radio" name="gender" value="Male">Male
+      <input type="radio" name="gender" value="Female">Female
+      </td>
+      </tr>
+      
+      <tr>
+      <td>Select Age Group : </td>
+      <td>
+      <select name="ageGroup">
+      <option value="18-20">18-20</option>
+      <option value="21-25">21-25</option>
+      <option value="">
+      
+      
+      </select>
+      
+         
+      </table>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+127.0.0.1 - - [26/Nov/2026:12:35:22 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:12:35:22 +0530] "GET /MyProject/ HTTP/1.1" 200 126
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:12:35:22 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:12:58:43 +0530] "GET /MyProject/ HTTP/1.1" 200 2074
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:12:58:43 +0530] "GET /MyProject/style.css HTTP/1.1" 200 1175
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:13:04:27 +0530] "GET /MyProject/?fullname=Aniket+Patil&email=Tanvideshmukh%40gmail.com&password=1234567890&confirmPassword=1234567890&mobile=9876526432&dob=2004-02-02&gender=Male&city=Pune&hobby=Cricket&address=Pimpri+Chinchwad HTTP/1.1" 200 2074
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:13:04:27 +0530] "GET /MyProject/style.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:13:07:21 +0530] "GET /MyProject/ HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [26/Nov/2026:13:07:21 +0530] "GET /MyProject/style.css HTTP/1.1" 304 -

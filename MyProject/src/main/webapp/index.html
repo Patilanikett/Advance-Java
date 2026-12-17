@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+
+        <label>Confirm Password:</label>
+        <input type="password" name="confirmPassword" placeholder="Confirm password" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile" placeholder="Enter mobile number">
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+
+        <label>Gender:</label>
+        <div class="gender">
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </div>
+
+        <label>City:</label>
+        <select name="city">
+            <option value="">Select City</option>
+            <option>Pune</option>
+            <option>Mumbai</option>
+            <option>Nashik</option>
+            <option>Latur</option>
+        </select>
+
+        <label>Hobbies:</label>
+        <div class="hobbies">
+            <input type="checkbox" name="hobby" value="Cricket"> Cricket
+            <input type="checkbox" name="hobby" value="Reading"> Reading
+            <input type="checkbox" name="hobby" value="Coding"> Coding
+        </div>
+
+        <label>Address:</label>
+        <textarea name="address" rows="4" placeholder="Enter your address"></textarea>
+
+        <div class="buttons">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </div>
+
+    </form>
+
+</body>
+</html>

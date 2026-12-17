@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.app.Servlet2&apos; to &apos;MyServlet2&apos;&#x0D;&#x0A;- Original project: &apos;ServletContext&apos;&#x0D;&#x0A;- Original element: &apos;com.app.Servlet2&apos;&#x0D;&#x0A;- Renamed element: &apos;com.app.MyServlet2&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Servlet2&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.app{Servlet2.java[Servlet2" matchStrategy="1" name="MyServlet2" qualified="false" references="true" similarDeclarations="false" stamp="1795801688555" textual="false" version="1.0"/>
+</session>

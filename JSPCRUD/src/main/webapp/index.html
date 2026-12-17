@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Registration</title>
+</head>
+<body>
+
+    <h2>Employee Registration Form</h2>
+
+    <form action="saveEmployee.jsp" method="post">
+
+        <table border="1" cellpadding="8">
+
+            <tr>
+                <td>Name</td>
+                <td>
+                    <input type="text" name="empName" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Password</td>
+                <td>
+                    <input type="password" name="empPassword" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td>
+                    <input type="email" name="empEmail" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Age Group</td>
+                <td>
+                    <select name="ageGroup" required>
+                        <option value="">Select Age Group</option>
+                        <option value="Below 18">Below 18</option>
+                        <option value="18-25">18-25</option>
+                        <option value="26-35">26-35</option>
+                        <option value="36-45">36-45</option>
+                        <option value="Above 45">Above 45</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender" value="Male" required> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" name="termsAccepted"
+                           value="true" required>
+                    I Accept Terms and Conditions
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <button type="submit">Register</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <br>
+
+    <a href="viewEmployee.jsp">View All Employees</a>
+
+</body>
+</html>

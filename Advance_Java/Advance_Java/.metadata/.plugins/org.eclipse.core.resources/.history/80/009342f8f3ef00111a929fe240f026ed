@@ -1,0 +1,6 @@
+package com.app.dao;
+
+public class BookDAO {
+	private static 	SessionFactory sessionFactory = null;
+
+}

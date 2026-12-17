@@ -1,0 +1,23 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<jsp:useBean id="s" class="/JavaBeanDemo/src/main/java/com/app/bean/Student.java"></jsp:useBean>
+<!-- Student s = new Student(); -->
+<jsp:setProperty property="*" name="s"/>
+Details:
+<hr>
+Student FName : <jsp:getProperty Property = "fName"/>
+<br><br>
+Student LName : <jsp:getProperty Property = "lName">
+<br><br>
+Strudent Age : <jsp:getProperty Property = "age" name = "s"/>
+<br><br>
+
+</body>
+</html>

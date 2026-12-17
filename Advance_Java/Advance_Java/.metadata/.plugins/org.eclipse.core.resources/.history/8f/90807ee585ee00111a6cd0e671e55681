@@ -1,0 +1,26 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" import="com.app.dao.EmployeeDAO,com.app.bean.Employee" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<%
+int id = Integer.parseInt(request.getParameter("id"));
+Employee e = EmployeeDAO.getEmployeeById(id);
+%>
+<h1>Edit Form</h1>
+<form action="editEmp.jsp" method="post">
+<table border="1">
+<tr>
+<input hidden="hidden" name="empId" value="<%= e.getEmpId()%>">
+</tr>
+<tr>
+
+</table>
+
+</form>
+</body>
+</html>

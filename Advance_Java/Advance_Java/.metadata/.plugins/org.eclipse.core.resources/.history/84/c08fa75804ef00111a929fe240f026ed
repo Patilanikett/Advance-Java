@@ -1,0 +1,5 @@
+package com.app.entity;
+import jakarta
+public class Student {
+
+}

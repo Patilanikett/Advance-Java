@@ -1,0 +1,17 @@
+package com.app.dao;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+
+
+public class BookDAO {
+	private static 	SessionFactory sessionFactory = null;
+	private static Session session = null;
+	
+	public static Session getSession() {
+		SessionFactory = new Congifuration().configure("hibernate.cfg.xnl")
+				.addAnnotatedClass("Book.class").buildSessionFactory 
+	}
+
+}

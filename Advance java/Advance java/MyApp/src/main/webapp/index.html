@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="resources/css/index.css">
+</head>
+
+<body>
+
+    <div class="container">
+    
+        <h2>Student Registration Form</h2>
+
+        <form id="myForm" onsubmit="return validateForm()">
+
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter Name">
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter Password">
+
+            <label>Course</label>
+            <select id="course">
+                <option value="">Select Course</option>
+                <option value="CDAC">CDAC</option>
+                <option value="DAC">DAC</option>
+                <option value="DBDA">DBDA</option>
+                <option value="DITISS">DITISS</option>
+            </select>
+
+            <label>Branch</label>
+            <div class="options">
+                <input type="radio" name="branch" value="Computer"> Computer
+                <input type="radio" name="branch" value="Electrical"> Electrical
+                <input type="radio" name="branch" value="Mechanical"> Mechanical
+            </div>
+
+            <label>Email</label>
+            <input type="text" id="email" placeholder="Enter Email">
+
+            <label>Gender</label>
+            <div class="options">
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+            </div>
+
+            <label>Age Group</label>
+            <select id="age">
+                <option value="">Select Age Group</option>
+                <option value="Below 18">Below 18</option>
+                <option value="18-25">18 - 25</option>
+                <option value="26-35">26 - 35</option>
+                <option value="36-45">36 - 45</option>
+                <option value="Above 45">Above 45</option>
+            </select>
+
+            <button type="submit">Register</button>
+
+            <button type="button" onclick="window.location.href='Login.html'">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="resources/js/validation.js"></script>
+
+</body>
+</html>

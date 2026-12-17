@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;MyApplication&apos;" deleteContents="false" description="Delete resource &apos;MyApplication&apos;" element1="/MyApplication" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1795676722015"/>&#x0A;<refactoring comment="Rename resource &apos;ServletRequest&apos; to &apos;QueryString&apos;" description="Rename resource &apos;ServletRequest&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/ServletRequest" name="QueryString" stamp="1795769210235" updateReferences="true"/>
+</session>

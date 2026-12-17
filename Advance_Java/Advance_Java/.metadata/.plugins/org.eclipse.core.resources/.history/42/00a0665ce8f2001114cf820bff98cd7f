@@ -1,0 +1,25 @@
+package com.app.entity;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Student {
+	private String firstName;
+	private String lastname;
+	private String country;
+	private Map<String,String>countryOptions;
+	private String language;
+	private String[]operatingSystem;
+	
+	public Student()
+	{
+		countryOptions = new HashMap<String,String>();
+		countryOptions.put("IN", "India");
+		countryOptions.put("DE", "Germany");
+		countryOptions.put("UK", "United Kingdom");
+		countryOptions.put("FR", "France");
+	}
+	
+	
+
+}

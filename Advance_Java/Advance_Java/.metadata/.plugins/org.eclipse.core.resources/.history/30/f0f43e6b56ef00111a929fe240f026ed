@@ -1,0 +1,29 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Home Page</title>
+</head>
+<body>
+<h1>Welcome To My Library Management Project </h1>
+<form action="">
+<table>
+<tr>
+<td>Enter UserName : </td>
+<td><input type="text" name=""></td>
+</tr>
+<tr>
+<td>Enter Password : </td>
+<td><input type="password" name="txtPass"></td>
+</tr>
+<tr>
+<td></td>
+<td><input type="submit" value="login"></td>
+</tr>
+</table>
+</form>
+
+</body>
+</html>

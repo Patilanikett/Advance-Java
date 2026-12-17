@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Engine</title>
+</head>
+<body>
+
+    <h2>Search Engine Application</h2>
+
+    <form action="SearchServlet" method="get">
+
+        Enter Search Data:
+        <input type="text" name="txtData" required>
+
+        <br><br>
+
+        Select Search Engine:
+
+        <select name="engine" required>
+            <option value="">Select Engine</option>
+            <option value="google">Google</option>
+            <option value="yahoo">Yahoo</option>
+            <option value="bing">Bing</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Search">
+
+    </form>
+
+</body>
+</html>

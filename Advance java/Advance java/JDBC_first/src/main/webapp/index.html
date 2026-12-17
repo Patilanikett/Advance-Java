@@ -1,0 +1,82 @@
+
+<!DOCTYPE>
+<html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="registrationServlet" method="post"">
+
+        <table>
+
+            <tr>
+                <td><label>Name</label></td>
+                <td>
+                    <input type="text" name="empName" placeholder="Enter Name">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Password</label></td>
+                <td>
+                    <input type="password" name="empPassword" placeholder="Enter Password">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Email</label></td>
+                <td>
+                    <input type="text" name="empEmail" placeholder="Enter Email">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Age Group</label></td>
+                <td>
+                    <select name="AgeGroup">
+                        <option value="">Select Age Group</option>
+                        <option value="Below 18">Below 18</option>
+                        <option value="18-25">18 - 25</option>
+                        <option value="26-35">26 - 35</option>
+                        <option value="36-45">36 - 45</option>
+                        <option value="Above 45">Above 45</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Gender</label></td>
+                <td>
+                    <input type="radio" name="Gender" value="Male"> Male
+                    <input type="radio" name="Gender" value="Female"> Female
+                    <input type="radio" name="Gender" value="Other"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="terms">
+                    I Accept Terms and Conditions
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <button type="submit">Register</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <script src="resources/js/validation.js"></script>
+
+</body>
+</html>

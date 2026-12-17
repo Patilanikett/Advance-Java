@@ -1,0 +1,32 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+    <%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>view Book</title>
+</head>
+<body>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Author</th>
+<th>Price</th>
+<th>Edit</th>
+<th>Delete</th>
+</tr>
+
+<c:forEach items="${sessionScope.list}" var="t"/>
+<tr>
+<td>${t.getid()}</td>
+<td>${t.getbookName()}</td>
+<td>${t.getbookAuthor()}</td>
+<td>${t.getbookPrice()}</td>
+<td><a href="editBook.jsp?id=${t.getid()}">Edit</a></td>
+ <td><a href="deleteBook.jsp?id=${t.getid()}">Delete</a></td>
+</table>
+</body>
+</html>

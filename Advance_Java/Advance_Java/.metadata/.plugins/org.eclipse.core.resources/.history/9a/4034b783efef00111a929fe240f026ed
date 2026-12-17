@@ -1,0 +1,58 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Book </title>
+<link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+
+<!-- Header -->
+<header class="header">
+    <h1>Hibernate Web Demo</h1>
+</header>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <a href="index.jsp">Home</a>
+    <a href="views/add.jsp">Add Books</a>
+    <a href="servl">View Books</a>
+</nav>
+
+<!-- Main Content -->
+<main class="container">
+
+    <form action="">
+<table>
+<tr>
+<td>Enter Book Name: </td>
+<td><input type="text" name="bookName"></td>
+</tr>
+<tr>
+<td>Enter Book Author : </td>
+<td><input type="text" name="bookAuthor"></td>
+</tr>
+<tr>
+<td>Enter Book Price : </td>
+<td><input type="text" name="bookPrice"></td>
+</tr>
+<tr>
+<td></td>
+<td><input text="submit" value="Add Book"></td>
+</tr>
+</table>
+</form>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Developed by: Ashish Bansode | Hibernate Web Demo</p>
+    <p>&copy; 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

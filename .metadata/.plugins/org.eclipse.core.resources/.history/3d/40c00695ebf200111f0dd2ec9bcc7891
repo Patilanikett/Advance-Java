@@ -1,0 +1,29 @@
+
+package com.app.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
+@Controller
+@RequestMapping("/api")
+public class DemoController {
+
+    @RequestMapping("/login")
+    public String getLoginform() {
+        return "Login-form";
+    }
+
+    @RequestMapping("/process")
+    public String processform(
+            @RequestParam("studentName") String studentName,
+            Model theModel) {
+
+        studentName = "Hi " + studentName.toUpperCase();
+
+        theModel.addAttribute("user", studentName);
+
+        return "success";
+    }
+}

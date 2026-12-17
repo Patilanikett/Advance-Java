@@ -1,0 +1,15 @@
+package com.app.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+@Controller
+@RequestMapping("/Student")
+public class DemoController {
+	@RequestMapping("ShowForm")
+	public String ShowFrom(Model theModel)
+	{
+		
+	}
+
+}

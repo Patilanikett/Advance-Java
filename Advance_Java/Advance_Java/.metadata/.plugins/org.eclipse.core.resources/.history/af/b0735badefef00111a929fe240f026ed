@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f4f9;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.header h1 {
+    font-size: 30px;
+}
+
+/* Navigation */
+.navbar {
+    background: white;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #243b55;
+    font-weight: 600;
+    margin: 0 20px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #007bff;
+}
+
+/* Main Container */
+.container {
+    width: 65%;
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    flex: 1;
+}
+
+.container h2 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 30px;
+}
+
+/* Form Table */
+table {
+    width: 100%;
+}
+
+td {
+    padding: 14px 10px;
+    font-weight: 500;
+}
+
+td input[type="text"],
+td input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd3df;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+}
+
+td input:focus {
+    border-color: #2463eb;
+    box-shadow: 0 0 5px rgba(36,99,235,0.2);
+}
+
+/* Submit Button */
+.btn {
+    background: #2463eb;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1747b0;
+}
+
+/* Footer */
+.footer {
+    background: #141e30;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+
+.footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .navbar a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    td {
+        display: block;
+        width: 100%;
+    }
+}

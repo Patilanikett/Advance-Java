@@ -1,0 +1,32 @@
+package com.app;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+import com.app.entity.Student;
+
+public class App {
+    public static void main(String[] args) {
+        // 1. Create SessionFactory
+        try (SessionFactory factory = new Configuration()
+                .configure("hibernate.cfg.xml")
+                .addAnnotatedClass(Student.class)
+                .buildSessionFactory();
+             // 2. Create Session
+             Session session = factory.openSession()) {
+
+            // 3. Begin transaction
+            session.beginTransaction();
+
+            // 4. Persist (save)
+            Student s = new Student();
+            s.setFirstName("Vishesh");
+            s.setLastName("Mane");
+            session.persist(s);
+
+            // 5. Commit transaction
+            session.getTransaction().commit();
+        }
+    }
+}  
+

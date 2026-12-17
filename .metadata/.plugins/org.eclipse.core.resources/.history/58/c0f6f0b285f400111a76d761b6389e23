@@ -1,0 +1,28 @@
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Confirmation</title>
+</head>
+<body>
+
+    <h1>Customer Registration Successful!</h1>
+
+    <h3>Customer Details</h3>
+
+    First Name: ${theCustomer.firstName}
+    <br><br>
+
+    Last Name: ${theCustomer.lastName}
+    <br><br>
+
+    <a href="${pageContext.request.contextPath}/customer/showForm">
+        Register Another Customer
+    </a>
+
+</body>
+</html>

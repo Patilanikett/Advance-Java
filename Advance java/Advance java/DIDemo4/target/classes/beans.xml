@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:context="http://www.springframework.org/schema/context" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd"> <!-- bean definitions here -->
+
+<context:annotation-config/>
+
+    <context:property-placeholder location="classpath:Student-info.properties"/>
+    <!-- <bean id="Student" class="com.app.bean.Student">
+    <property name="name" value="Rahul"></property>
+    <property name="hobby" value="reading"></property>
+    <property name="interestedCourse" value="JAVA"></property>
+    </bean> -->
+    
+    <bean id="Student" class="com.app.bean.Student">
+    <property name="name" value="${Student.name}"></property>
+    <property name="hobby" value="${Student.hobby}"></property>
+    <property name="interestedCourse" value="${Student.interestedCourse}"></property>
+    </bean>
+    
+    <!-- <bean id="Student" class="com.app.bean.Student"></bean> -->
+
+</beans>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+    <wb-module deploy-name="ServletCRUDDemo">
+        <property name="context-root" value="ServletCRUDDemo"/>
+        <property name="java-output-path" value="/ServletCRUDDemo/build/classes"/>
+    </wb-module>
+</project-modules>
